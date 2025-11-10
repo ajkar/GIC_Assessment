@@ -1,0 +1,11 @@
+{
+  "testFiles": "**/*.{feature,js}",
+  "integrationFolder": "cypress/integration",
+  "supportFile": "cypress/support/index.js",
+  "pluginsFile": "cypress/plugins/index.js",
+  "baseUrl": "https://www.demoblaze.com/",
+  "video": false,
+  "defaultCommandTimeout": 10000,
+  "viewportWidth": 1280,
+  "viewportHeight": 720
+}
